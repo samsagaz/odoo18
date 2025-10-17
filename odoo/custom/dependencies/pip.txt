@@ -1,0 +1,5 @@
+git+https://github.com/OCA/openupgradelib.git@master
+unicodecsv
+unidecode
+jingtrang
+git+https://github.com/ingadhoc/pyafipws.git@odoo18
